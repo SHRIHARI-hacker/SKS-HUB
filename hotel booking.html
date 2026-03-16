@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SKS HUB - Hotel Booking</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#ff8c00;
+}
+
+nav a{
+margin:0 18px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ff8c00;
+}
+
+/* HERO */
+
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero span{
+color:#ff8c00;
+}
+
+/* SEARCH BAR */
+
+.search-box{
+background:#111;
+max-width:1000px;
+margin:30px auto;
+padding:20px;
+border-radius:10px;
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.search-box input,
+.search-box select{
+padding:12px;
+border:none;
+border-radius:6px;
+flex:1;
+}
+
+.search-box button{
+background:#ff8c00;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* HOTEL DEALS */
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
+}
+
+.section h2{
+color:#ff8c00;
+margin-bottom:20px;
+}
+
+/* HOTEL CARDS */
+
+.hotel-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+}
+
+.hotel-card{
+background:#111;
+border-radius:10px;
+overflow:hidden;
+}
+
+.hotel-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.hotel-info{
+padding:15px;
+}
+
+.hotel-info h3{
+color:#ff8c00;
+margin:5px 0;
+}
+
+.price{
+font-weight:bold;
+margin-top:5px;
+}
+
+.book{
+display:inline-block;
+margin-top:10px;
+background:#ff8c00;
+color:black;
+padding:8px 16px;
+border-radius:5px;
+text-decoration:none;
+}
+
+/* DESTINATIONS */
+
+.destinations{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.destination-card{
+background:#111;
+border-radius:10px;
+overflow:hidden;
+text-align:center;
+}
+
+.destination-card img{
+width:100%;
+height:130px;
+object-fit:cover;
+}
+
+.destination-card h4{
+padding:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:60px;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">🏨 SKS HUB</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="flight.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="cab.html">Cab</a>
+<a href="railways.html">Railways</a>
+
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Find Your <span>Perfect Hotel</span></h1>
+<p>Compare hotel prices and book your stay</p>
+
+</section>
+
+<!-- SEARCH BAR -->
+
+<form action="hotelconfirm.html">
+
+<div class="search-box">
+
+<input type="text" placeholder="Destination / City" required>
+
+<input type="date" required>
+
+<input type="date" required>
+
+<select>
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>Family</option>
+</select>
+
+<button type="submit">Search</button>
+
+</div>
+
+</form>
+
+<!-- HOTEL DEALS -->
+
+<section class="section">
+
+<h2>Hot Hotel Deals</h2>
+
+<div class="hotel-grid">
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+<div class="hotel-info">
+<h3>Grand Palace Hotel</h3>
+<p>📍 Chennai ⭐⭐⭐⭐</p>
+<p class="price">₹3500 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+<div class="hotel-info">
+<h3>City Comfort Inn</h3>
+<p>📍 Bangalore ⭐⭐⭐</p>
+<p class="price">₹2200 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+<div class="hotel-info">
+<h3>Royal Residency</h3>
+<p>📍 Mumbai ⭐⭐⭐⭐⭐</p>
+<p class="price">₹5000 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<div class="hotel-info">
+<h3>Beach Paradise</h3>
+<p>📍 Goa ⭐⭐⭐⭐</p>
+<p class="price">₹4200 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1551776235-dde6d482980b">
+<div class="hotel-info">
+<h3>Lake View Resort</h3>
+<p>📍 Udaipur ⭐⭐⭐⭐</p>
+<p class="price">₹3900 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7">
+<div class="hotel-info">
+<h3>Mountain Bliss Hotel</h3>
+<p>📍 Manali ⭐⭐⭐</p>
+<p class="price">₹2800 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4">
+<div class="hotel-info">
+<h3>Luxury Crown Suites</h3>
+<p>📍 Delhi ⭐⭐⭐⭐⭐</p>
+<p class="price">₹5200 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="ok1.jpg">
+<div class="hotel-info">
+<h3>Sunrise Stay</h3>
+<p>📍 Pondicherry ⭐⭐⭐</p>
+<p class="price">₹2000 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c">
+<div class="hotel-info">
+<h3>Golden Sands Resort</h3>
+<p>📍 Goa ⭐⭐⭐⭐</p>
+<p class="price">₹4500 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+<div class="hotel-info">
+<h3>Metro Stay Hotel</h3>
+<p>📍 Hyderabad ⭐⭐⭐</p>
+<p class="price">₹2100 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d">
+<div class="hotel-info">
+<h3>Emerald Grand</h3>
+<p>📍 Kochi ⭐⭐⭐⭐</p>
+<p class="price">₹3300 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1576678927484-cc907957088c">
+<div class="hotel-info">
+<h3>Skyline Hotel</h3>
+<p>📍 Kolkata ⭐⭐⭐⭐</p>
+<p class="price">₹3100 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1584132915807-fd1f5fbc078f">
+<div class="hotel-info">
+<h3>Blue Lagoon Resort</h3>
+<p>📍 Andaman ⭐⭐⭐⭐</p>
+<p class="price">₹4800 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="ok2.jpg">
+<div class="hotel-info">
+<h3>Urban Elite Hotel</h3>
+<p>📍 Pune ⭐⭐⭐⭐</p>
+<p class="price">₹3400 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570">
+<div class="hotel-info">
+<h3>Heritage Palace Stay</h3>
+<p>📍 Jaipur ⭐⭐⭐⭐⭐</p>
+<p class="price">₹4700 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+<div class="hotel-card">
+<img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7">
+<div class="hotel-info">
+<h3>Hilltop Retreat</h3>
+<p>📍 Ooty ⭐⭐⭐⭐</p>
+<p class="price">₹3600 / night</p>
+<a class="book" href="hotelconfirm.html">Book</a>
+</div>
+</div>
+
+</div>
+<footer>
+
+<p>© 2026 SKS HUB Travel Platform</p>
+
+<p>🔗 LinkedIn:
+<a href="https://www.linkedin.com/in/shriharikumaravel13/" target="_blank">
+linkedin.com/in/shriharikumaravel13
+</a>
+</p>
+
+</footer>
+
+</body>
+</html>

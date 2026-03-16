@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SKS HUB Railway Booking</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:black;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#ff8c00;
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:40px;
+background:linear-gradient(#1e3c72,#2a5298);
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.results{
+max-width:900px;
+margin:auto;
+}
+
+.train-card{
+background:#111;
+padding:20px;
+margin:15px;
+border-left:5px solid #ff8c00;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.book{
+background:#ff8c00;
+padding:8px 18px;
+color:black;
+text-decoration:none;
+border-radius:6px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+<div class="logo">🚆 SKS HUB</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="flight.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="railways.html">Railways</a>
+<a href="cab.html">Cab</a>
+<a href="hotel booking.html">Hotel</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Book Your Train</h1>
+<p>Fast • Safe • Comfortable</p>
+</section>
+
+<section class="results">
+
+<h2 style="text-align:center;color:#ff8c00;">Available Trains</h2>
+
+<div class="train-card">
+<div>
+<h3>Chennai Express</h3>
+<p>Chennai → Bangalore</p>
+</div>
+<a class="book" href="railwayticket.html?train=Chennai Express&from=Chennai&to=Bangalore">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Rajdhani Express</h3>
+<p>Chennai → Delhi</p>
+</div>
+<a class="book" href="railwayticket.html?train=Rajdhani Express&from=Chennai&to=Delhi">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Duronto Express</h3>
+<p>Chennai → Mumbai</p>
+</div>
+<a class="book" href="railwayticket.html?train=Duronto Express&from=Chennai&to=Mumbai">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Shatabdi Express</h3>
+<p>Delhi → Chandigarh</p>
+</div>
+<a class="book" href="railwayticket.html?train=Shatabdi Express&from=Delhi&to=Chandigarh">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Vande Bharat</h3>
+<p>Chennai → Mysore</p>
+</div>
+<a class="book" href="railwayticket.html?train=Vande Bharat&from=Chennai&to=Mysore">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Tejas Express</h3>
+<p>Mumbai → Goa</p>
+</div>
+<a class="book" href="railwayticket.html?train=Tejas Express&from=Mumbai&to=Goa">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Howrah Mail</h3>
+<p>Chennai → Kolkata</p>
+</div>
+<a class="book" href="railwayticket.html?train=Howrah Mail&from=Chennai&to=Kolkata">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Kerala Express</h3>
+<p>Delhi → Trivandrum</p>
+</div>
+<a class="book" href="railwayticket.html?train=Kerala Express&from=Delhi&to=Trivandrum">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Pandian Express</h3>
+<p>Chennai → Madurai</p>
+</div>
+<a class="book" href="railwayticket.html?train=Pandian Express&from=Chennai&to=Madurai">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Vaigai Express</h3>
+<p>Chennai → Madurai</p>
+</div>
+<a class="book" href="railwayticket.html?train=Vaigai Express&from=Chennai&to=Madurai">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Charminar Express</h3>
+<p>Chennai → Hyderabad</p>
+</div>
+<a class="book" href="railwayticket.html?train=Charminar Express&from=Chennai&to=Hyderabad">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Kanyakumari Express</h3>
+<p>Chennai → Kanyakumari</p>
+</div>
+<a class="book" href="railwayticket.html?train=Kanyakumari Express&from=Chennai&to=Kanyakumari">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Grand Trunk Express</h3>
+<p>Delhi → Chennai</p>
+</div>
+<a class="book" href="railwayticket.html?train=Grand Trunk Express&from=Delhi&to=Chennai">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Tamil Nadu Express</h3>
+<p>Delhi → Chennai</p>
+</div>
+<a class="book" href="railwayticket.html?train=Tamil Nadu Express&from=Delhi&to=Chennai">Book</a>
+</div>
+
+<div class="train-card">
+<div>
+<h3>Coromandel Express</h3>
+<p>Chennai → Kolkata</p>
+</div>
+<a class="book" href="railwayticket.html?train=Coromandel Express&from=Chennai&to=Kolkata">Book</a>
+</div>
+
+</section>
+
+</body>
+</html>

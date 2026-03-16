@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKS HUB</title>
+
+<style>
+
+/* GENERAL */
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0b0b0b;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:26px;
+font-weight:bold;
+color:#ff8c00;
+}
+
+.logo img{
+height:45px;
+}
+
+
+/* NAV LINKS */
+
+nav a{
+margin:0 20px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ff8c00;
+}
+
+
+/* LOGIN BUTTON */
+
+.login{
+background:#ff8c00;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background-image:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://www.spitiholidayadventure.com/storage/5970ab6b933d7.jpg");
+
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#ff8c00;
+}
+
+.hero p{
+color:#ccc;
+max-width:600px;
+font-size:18px;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.start{
+background:#ff8c00;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+margin-right:10px;
+cursor:pointer;
+}
+
+.bookings{
+background:#222;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.bookings:hover{
+background:#ff8c00;
+color:black;
+}
+
+
+/* SERVICES */
+
+.services{
+padding:80px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:30px;
+width:220px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#ff8c00;
+}
+
+.card p{
+font-size:14px;
+color:#ccc;
+}
+
+.card button{
+margin-top:10px;
+padding:10px 15px;
+border:none;
+background:black;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+/* FAQ */
+
+.faq{
+padding:70px 20px;
+text-align:center;
+}
+
+.faq h2{
+color:#ff8c00;
+margin-bottom:40px;
+}
+
+.faq-box{
+max-width:900px;
+margin:auto;
+}
+
+.faq-item{
+background:#111;
+padding:25px;
+margin-bottom:20px;
+border-radius:10px;
+border-left:5px solid #ff8c00;
+text-align:left;
+}
+
+.faq-item h3{
+color:#ff8c00;
+}
+
+
+/* SUPPORT */
+
+.support{
+padding:70px 20px;
+background:#111;
+text-align:center;
+}
+
+.support h2{
+color:#ff8c00;
+}
+
+.support-grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:30px;
+}
+
+.support-card{
+background:#0b0b0b;
+padding:25px;
+width:220px;
+border-radius:10px;
+border:1px solid #ff8c00;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:40px;
+color:#aaa;
+}
+
+footer a{
+color:#ff8c00;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+<div class="logo">
+<img src="logo.jpeg">
+<span>SKS HUB</span>
+</div>
+
+<nav>
+<a href="flight.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="railways.html">Railways</a>
+<a href="cab.html">Cab</a>
+<a href="roombooking.html">Hotels</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<button class="login">Login</button>
+
+</header>
+
+
+
+<section class="hero">
+
+<h1>Book Everything <span>in One Place</span></h1>
+
+<p>
+Flights, buses, trains, cabs, bikes and hotels — plan your travel easily with SKS HUB.
+</p>
+
+<div class="buttons">
+
+<button class="start">Start Booking</button>
+
+<button class="bookings" onclick="window.location.href='mybookings.html'">
+My Bookings
+</button>
+
+</div>
+
+</section>
+
+
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>✈ Flight Booking</h3>
+<p>Book domestic and international flights easily.</p>
+<a href="flight.html"><button>Book Now</button></a>
+</div>
+
+<div class="card">
+<h3>🚌 Bus Booking</h3>
+<p>Find buses to travel between cities.</p>
+<a href="bus.html"><button>Book Now</button></a>
+</div>
+
+<div class="card">
+<h3>🚆 Railway Booking</h3>
+<p>Book train tickets across cities easily.</p>
+<a href="railways.html"><button>Book Now</button></a>
+</div>
+
+<div class="card">
+<h3>🚗 Cab Booking</h3>
+<p>Book cabs for airport or city travel.</p>
+<a href="cab.html"><button>Book Now</button></a>
+</div>
+
+<div class="card">
+<h3>🏨 Hotel Booking</h3>
+<p>Find and book hotels at the best price.</p>
+<a href="roombooking.html"><button>Book Now</button></a>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-box">
+
+<div class="faq-item">
+<h3>How do I book tickets?</h3>
+<p>Select a service like flight, bus, train or hotel and fill the booking form.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I cancel my ticket?</h3>
+<p>Yes. You can cancel tickets from the My Bookings section.</p>
+</div>
+
+<div class="faq-item">
+<h3>Is online payment secure?</h3>
+<p>All payments are secured with encrypted payment systems.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="support">
+
+<h2>Need Help?</h2>
+
+<p>Our support team is available 24/7.</p>
+
+<div class="support-grid">
+
+<div class="support-card">
+<h3>📞 Phone</h3>
+<p>+91 9042989789</p>
+</div>
+
+<div class="support-card">
+<h3>📍 Location</h3>
+<p>Chennai, India</p>
+</div>
+
+<div class="support-card">
+<h3>🔗 LinkedIn</h3>
+<a href="https://www.linkedin.com/in/shriharikumaravel13/" target="_blank">
+Visit Profile
+</a>
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 SKS HUB Travel Platform</p>
+
+</footer>
+
+</body>
+</html>
+```

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SKS HUB Flight Ticket</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0b0b0b;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.ticket{
+background:white;
+width:600px;
+padding:30px;
+border-radius:10px;
+}
+
+h2{
+text-align:center;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+margin:10px 0;
+}
+
+input{
+border:none;
+border-bottom:1px solid black;
+width:200px;
+}
+
+button{
+margin-top:20px;
+padding:10px;
+background:#ff8c00;
+border:none;
+border-radius:5px;
+cursor:pointer;
+width:100%;
+}
+
+@media print{
+button{display:none;}
+body{background:white;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="ticket">
+
+<h2>✈ SKS HUB Flight Ticket</h2>
+
+<div class="row">
+<span>Passenger Name</span>
+<input type="text">
+</div>
+
+<div class="row">
+<span>Age</span>
+<input type="number">
+</div>
+
+<div class="row">
+<span>From</span>
+<input type="text">
+</div>
+
+<div class="row">
+<span>To</span>
+<input type="text">
+</div>
+
+<div class="row">
+<span>Date</span>
+<input type="date">
+</div>
+
+<div class="row">
+<span>Seat</span>
+<input type="text" value="12A">
+</div>
+
+<button onclick="window.print()">Download Ticket PDF</button>
+
+</div>
+
+</body>
+</html>

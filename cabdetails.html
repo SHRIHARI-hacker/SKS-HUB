@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SKS HUB Cab Booking Confirmation</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+}
+
+.container{
+width:750px;
+margin:40px auto;
+background:#111;
+padding:30px;
+border-radius:10px;
+}
+
+h1{
+text-align:center;
+color:#ff8c00;
+}
+
+.details{
+background:#1a1a1a;
+padding:20px;
+border-radius:8px;
+line-height:30px;
+margin-top:20px;
+}
+
+.label{
+color:#ff8c00;
+font-weight:bold;
+}
+
+.driver{
+margin-top:30px;
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.driver img{
+width:100px;
+border-radius:50%;
+}
+
+.driver-info{
+line-height:28px;
+}
+
+.btn{
+background:#ff8c00;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+margin-top:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚖 Cab Booking Confirmed</h1>
+
+<div class="details">
+
+<p><span class="label">Passenger:</span> <span id="name"></span></p>
+
+<p><span class="label">Pickup Location:</span> <span id="pickup"></span></p>
+
+<p><span class="label">Drop Location:</span> <span id="drop"></span></p>
+
+<p><span class="label">Pickup Time:</span> <span id="time"></span></p>
+
+<p><span class="label">Passengers:</span> <span id="passengers"></span></p>
+
+<p><span class="label">Phone:</span> <span id="phone"></span></p>
+
+</div>
+
+
+<div class="driver">
+
+<img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png">
+
+<div class="driver-info">
+
+<h3>Driver Details</h3>
+
+<p><span class="label">Driver Name:</span> Ravi Kumar</p>
+
+<p><span class="label">Car Model:</span> Swift Dzire</p>
+
+<p><span class="label">Car Number:</span> TN 09 AB 5678</p>
+
+<p><span class="label">Driver Phone:</span> +91 9876543210</p>
+
+<p><span class="label">Rating:</span> ⭐⭐⭐⭐☆</p>
+
+</div>
+
+</div>
+
+<button class="btn" onclick="window.print()">Download Ride Details</button>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("name").textContent = params.get("name");
+document.getElementById("pickup").textContent = params.get("pickup");
+document.getElementById("drop").textContent = params.get("drop");
+document.getElementById("time").textContent = params.get("time");
+document.getElementById("passengers").textContent = params.get("passengers");
+document.getElementById("phone").textContent = params.get("phone");
+
+</script>
+
+</body>
+</html>

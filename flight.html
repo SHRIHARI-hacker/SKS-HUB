@@ -1,0 +1,276 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKS HUB - Flights</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:26px;
+font-weight:bold;
+color:#ff8c00;
+}
+
+.logo img{
+height:40px;
+}
+
+nav a{
+margin:0 18px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ff8c00;
+}
+
+.login{
+background:#ff8c00;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* HERO SKY */
+
+.hero{
+height:50vh;
+background:linear-gradient(#1e3c72,#2a5298);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#ff8c00;
+}
+
+/* AIRPLANE */
+
+.plane{
+position:absolute;
+top:55%;
+left:-300px;
+width:260px;
+animation:flyPlane 12s linear infinite;
+mix-blend-mode:screen;
+filter:brightness(1.1) contrast(1.1);
+opacity:0.95;
+}
+
+/* CLOUDS */
+
+.cloud{
+position:absolute;
+width:160px;
+opacity:0.9;
+}
+
+.cloud1{
+top:18%;
+left:-200px;
+animation:moveCloud1 22s linear infinite;
+}
+
+.cloud2{
+top:38%;
+left:-300px;
+animation:moveCloud2 28s linear infinite;
+}
+
+/* ANIMATIONS */
+
+@keyframes flyPlane{
+0%{left:-300px;}
+100%{left:120%;}
+}
+
+@keyframes moveCloud1{
+0%{left:-200px;}
+100%{left:120%;}
+}
+
+@keyframes moveCloud2{
+0%{left:-300px;}
+100%{left:120%;}
+}
+
+/* BOOKING FORM */
+
+.booking{
+background:#111;
+padding:40px;
+margin:60px auto;
+width:450px;
+border-radius:10px;
+text-align:center;
+}
+
+.booking h2{
+margin-bottom:20px;
+}
+
+.booking input,
+.booking select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+}
+
+/* BUTTON */
+
+.submit-btn{
+display:block;
+background:#ff8c00;
+padding:14px;
+border-radius:6px;
+margin-top:10px;
+cursor:pointer;
+color:white;
+text-decoration:none;
+border:none;
+width:100%;
+font-size:16px;
+}
+
+.submit-btn:hover{
+background:#ffa733;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:60px;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="logo.jpeg">
+<span>SKS HUB</span>
+</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="flight.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="railways.html">Railways</a>
+<a href="cab.html">Cab</a>
+<a href="bike.html">Bike</a>
+<a href="contact.html">Contact</a>
+<a href="roombooking.html">Hotels</a>
+</nav>
+
+<button class="login">Login</button>
+
+</header>
+
+
+<section class="hero">
+
+<h1>Fly with <span>SKS HUB</span></h1>
+<p>Enter passenger details to generate ticket</p>
+
+<img class="plane" src="flight1-removebg-preview.png">
+
+<img class="cloud cloud1" src="cloud.png">
+<img class="cloud cloud2" src="cloud.png">
+
+</section>
+
+
+<section class="booking">
+
+<h2>Passenger Details</h2>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="number" placeholder="Age" required>
+
+<select>
+<option>Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<input type="text" placeholder="Passport / ID Number">
+
+<input type="text" placeholder="From City">
+
+<input type="text" placeholder="To City">
+
+<input type="date">
+
+<select>
+<option>Economy Class</option>
+<option>Business Class</option>
+<option>First Class</option>
+</select>
+
+<input type="email" placeholder="Email Address">
+
+<input type="tel" placeholder="Phone Number">
+
+<button class="submit-btn" onclick="window.location.href='flightticket.html'">
+Generate Ticket
+</button>
+
+</section>
+
+
+<footer>
+<p>© 2026 SKS HUB Travel Platform</p>
+</footer>
+
+</body>
+</html>
+```

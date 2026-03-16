@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKS HUB - Cab Booking</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:black;
+border-bottom:2px solid #ff8c00;
+}
+
+.logo{
+font-size:24px;
+color:#ff8c00;
+font-weight:bold;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+font-size:16px;
+}
+
+nav a:hover{
+color:#ff8c00;
+}
+
+.nav-btn{
+background:#ff8c00;
+border:none;
+padding:10px 20px;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 10%;
+background:#111;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+margin-bottom:30px;
+color:#ccc;
+}
+
+
+/* BOOKING FORM */
+
+.booking-form{
+background:#222;
+width:320px;
+margin:auto;
+padding:25px;
+border-radius:10px;
+border:1px solid #ff8c00;
+}
+
+.booking-form input,
+.booking-form select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:none;
+border-radius:5px;
+}
+
+.booking-form button{
+width:100%;
+padding:12px;
+background:#ff8c00;
+border:none;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+}
+
+
+/* CAR WALLPAPER */
+
+.car-wallpaper{
+height:500px;
+display:flex;
+margin-top:50px;
+background:black;
+}
+
+.car-wallpaper img{
+width:50%;
+object-fit:cover;
+}
+
+.overlay{
+flex:1;
+background:#000;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:50px;
+}
+
+.overlay h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.main-btn{
+margin-top:20px;
+padding:12px 30px;
+background:#ff8c00;
+border:none;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+}
+
+
+/* SERVICES */
+
+.services{
+padding:80px 10%;
+text-align:center;
+background:#111;
+}
+
+.service-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#222;
+padding:30px;
+width:220px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+background:#ff8c00;
+color:black;
+transform:translateY(-10px);
+}
+
+
+/* CARS */
+
+.cars{
+padding:80px 10%;
+text-align:center;
+}
+
+.car-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.car{
+background:#222;
+padding:20px;
+border-radius:10px;
+width:250px;
+height:260px;
+transition:0.4s;
+box-shadow:0 0 10px rgba(0,0,0,0.6);
+overflow:hidden;
+}
+
+.car:hover{
+transform:translateY(-10px);
+background:#ff8c00;
+color:black;
+box-shadow:0 10px 25px rgba(0,0,0,0.8);
+}
+
+.car img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+transition:0.4s;
+}
+
+.car:hover img{
+transform:scale(1.1);
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+border-top:2px solid #ff8c00;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<header>
+
+<div class="logo">🚖 SKS HUB</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="flights.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="railways.html">Railways</a>
+<a href="bike.html">Bike</a>
+<a href="hotelbooking.html">Hotels</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<button class="nav-btn">Book Ride</button>
+
+</header>
+
+
+<section class="hero">
+
+<h1>Book Your Ride Instantly</h1>
+<p>Safe • Fast • Affordable Cab Service</p>
+
+<div class="booking-form">
+
+<h2>Book a Ride</h2>
+
+<form action="cabdetails.html">
+
+<input type="text" name="pickup" placeholder="Pickup Location" required>
+
+<input type="text" name="drop" placeholder="Drop Location" required>
+
+<input type="date" name="date" required>
+
+<select name="cab">
+<option>Select Cab</option>
+<option>Mini</option>
+<option>Sedan</option>
+<option>SUV</option>
+<option>Traveller</option>
+</select>
+
+<button type="submit">Find Cab</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<section class="car-wallpaper">
+
+<img src="taxi background.jpeg">
+
+<div class="overlay">
+
+<h1>Your Ride Is Just One Click Away 🚖</h1>
+<p>Comfortable rides anytime anywhere</p>
+
+<button class="main-btn">Book Now</button>
+
+</div>
+
+</section>
+
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="card">
+<h3>🚖 City Ride</h3>
+<p>Fast rides within the city.</p>
+</div>
+
+<div class="card">
+<h3>✈ Airport Pickup</h3>
+<p>On-time airport pickup.</p>
+</div>
+
+<div class="card">
+<h3>🛣 Outstation</h3>
+<p>Travel outside city easily.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="cars">
+
+<h2>Available Cars</h2>
+
+<div class="car-container">
+
+<div class="car">
+<img src="sedan.png">
+<h3>Sedan</h3>
+</div>
+
+<div class="car">
+<img src="suv.png">
+<h3>SUV</h3>
+</div>
+
+<div class="car">
+<img src="mini.png">
+<h3>Mini</h3>
+</div>
+
+<div class="car">
+<img src="tempo .png">
+<h3>Family Traveller</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 SKS HUB Travel Platform</p>
+
+</footer>
+
+</body>
+</html>

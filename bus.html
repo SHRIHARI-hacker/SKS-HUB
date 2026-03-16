@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SKS HUB - Bus Booking</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:26px;
+font-weight:bold;
+color:#ff8c00;
+}
+
+.logo img{
+height:40px;
+}
+
+nav a{
+margin:0 18px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ff8c00;
+}
+
+
+/* HERO */
+
+.hero{
+height:45vh;
+background:linear-gradient(#1e3c72,#2a5298);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero span{
+color:#ff8c00;
+}
+
+/* BUS ANIMATION */
+
+.bus{
+position:absolute;
+bottom:20px;
+left:-200px;
+width:180px;
+animation:busMove 12s linear infinite;
+}
+
+@keyframes busMove{
+
+0%{
+left:-200px;
+}
+
+100%{
+left:120%;
+}
+
+}
+
+
+/* BOOKING FORM */
+
+.booking{
+background:#111;
+padding:40px;
+margin:60px auto;
+width:450px;
+border-radius:10px;
+text-align:center;
+}
+
+.booking h2{
+margin-bottom:20px;
+}
+
+.booking input,
+.booking select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+}
+
+.booking button{
+background:#ff8c00;
+border:none;
+padding:14px;
+width:100%;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:60px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="logo.jpeg">
+<span>SKS HUB</span>
+</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="flight.html">Flights</a>
+<a href="bus.html">Bus</a>
+<a href="railways.html">Railways</a>
+<a href="cab.html">Cab</a>
+<a href="hotel booking.html">Hotel</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h1>Travel by <span>Bus</span></h1>
+<p>Comfortable and affordable bus journeys</p>
+
+<img class="bus" src="bus1.png">
+
+</section>
+
+
+<section class="booking">
+
+<h2>Bus Ticket Booking</h2>
+
+<form action="busticket.html" method="GET">
+
+<input type="text" name="name" placeholder="Passenger Name" required>
+
+<input type="text" name="from" placeholder="From City" required>
+
+<input type="text" name="to" placeholder="To City" required>
+
+<input type="date" name="date" required>
+
+<select name="passengers">
+<option value="1 Passenger">1 Passenger</option>
+<option value="2 Passengers">2 Passengers</option>
+<option value="3 Passengers">3 Passengers</option>
+</select>
+
+<input type="text" name="phone" placeholder="Phone Number">
+
+<button type="submit">Generate Ticket</button>
+
+</form>
+
+</section>
+
+
+<footer>
+<p>© 2026 SKS HUB Travel Platform</p>
+</footer>
+
+</body>
+</html>
+```
